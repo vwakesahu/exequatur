@@ -6,8 +6,8 @@ const APP = "https://app.exequatur.xyz";
 
 export default function Footer() {
   return (
-    <footer className="fixed bottom-0 left-0 -z-10 flex min-h-[34rem] w-full items-end bg-neutral-950">
-      <div className="w-full px-6 pb-16 md:px-10">
+    <footer className="flex md:fixed md:bottom-0 md:left-0 md:-z-10 md:min-h-[34rem] w-full items-end bg-neutral-950">
+      <div className="w-full px-6 pb-12 pt-12 md:px-10 md:pb-16">
         <div className="mx-auto max-w-7xl">
           <div className="flex flex-col gap-8 border-b border-white/10 pb-8 md:flex-row md:items-start md:justify-between">
             <div className="max-w-sm">
@@ -38,8 +38,10 @@ export default function Footer() {
               </div>
             </div>
           </div>
-          <p className="pt-6 text-sm text-white/40">
-            &copy; 2026 exequatur. Built for the A2A, Best Agent and Venice tracks.
+          <p className="pt-6 text-sm leading-relaxed text-white/60">
+            Exequatur is a product of WakeUX, a GST-registered sole proprietorship based in India.
+            <br />
+            &copy; 2026 WakeUX. All rights reserved.
           </p>
         </div>
       </div>

@@ -27,7 +27,7 @@ export default function Page() {
     <div className="relative max-w-full">
       <Grain />
       {/* mb < footer height so the footer text reveals but the top stays behind the content (black backdrop) */}
-      <div className="relative z-10 mb-[24rem] w-full rounded-b-[60px] pb-24 md:rounded-b-[120px]" style={MESH}>
+      <div className="relative z-10 md:mb-[24rem] w-full rounded-b-[60px] pb-24 md:rounded-b-[120px]" style={MESH}>
         <Navbar />
         <Hero />
         <Features />
